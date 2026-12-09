@@ -1,4 +1,4 @@
-# PACT: Predicate-Anchored Vulnerability Triage for Smart Contracts
+# PACT: Predicate-Anchored Vulnerability Triage Against Taxonomic Homonymy in Smart Contracts
 
 Official runnable implementation of **PACT** and the **SASC-193** cluster-unique benchmark index.
 
