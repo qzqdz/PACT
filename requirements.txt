@@ -1,0 +1,5 @@
+numpy>=1.24
+# Optional (only needed for scripts/hydrate_from_sasc.py):
+# pandas>=2.0
+# pyarrow>=14.0
+# huggingface_hub>=0.20

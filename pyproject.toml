@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pact-triage"
+version = "1.0.0"
+description = "PACT: Predicate-Anchored Vulnerability Triage for Smart Contracts"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+  {name = "Yu Yan", email = "yanyu24z@ict.ac.cn"}
+]
+dependencies = [
+  "numpy>=1.24",
+]
+
+[project.urls]
+Repository = "https://github.com/qzqdz/PACT"
+
+[project.optional-dependencies]
+sasc = ["pandas>=2.0", "pyarrow>=14.0", "huggingface_hub>=0.20"]
+
+[tool.setuptools.packages.find]
+include = ["pact*"]
